@@ -74,7 +74,7 @@
         @php($slides = ($slides ?? collect()))
         @forelse($slides as $i => $slide)
           <div class="carousel-item {{ $i === 0 ? 'active' : '' }}">
-            <img src="{{ asset('storage/'.$slide->image_path) }}" alt="{{ $slide->title ?? 'Slide '.($i+1) }}">
+            <img src="{{ asset('storage/slide/'.$slide->image_path) }}" alt="{{ $slide->title ?? 'Slide '.($i+1) }}">
             @if($slide->title || $slide->caption)
               <div class="carousel-caption text-start">
                 @if($slide->title)
